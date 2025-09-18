@@ -1,3 +1,34 @@
+# Update
+Before the experiments, **please run the command below**:
+```bash
+pip install torchtext
+pip install torchdata==0.8.0
+pip install portalocker>=2.0.0
+pip install spacy
+python -m spacy download de_core_news_sm
+python -m spacy download en_core_web_sm
+```
+
+and check the **packages version**. Here are the versions of some important packages I used in this project, for refernce only:
+```
+python==3.10.16
+torch==2.3.1+cu121
+torchtext==0.18.0
+spacy==3.8.7
+sentencepiece==0.2.0
+numpy==2.2.4
+pandas==2.2.3
+tqdm==4.67.1
+scipy==1.15.2
+matplotlib==3.10.1
+```
+
+If you encounter problems related to **UnicodeDecodeError** like:UnicodeDecodeError: 'utf-8' codec can't decode byte 0x80 in position 37: invalid start byte
+
+just unzip the datasets mannually and organize the project structure properly like:
+
+![structure](image/structure.jpg)
+
 ### WARNING
 This code was written in 2019, and I was not very familiar with transformer model in that time.
 So don't trust this code too much. Currently I am not managing this code well, so please open pull requests if you find bugs in the code and want to fix.

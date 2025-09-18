@@ -1,7 +1,7 @@
 """
-@author : Hyunwoong
-@when : 2019-10-22
-@homepage : https://github.com/gusdnd852
+@author : Chalielee
+@when : 2025-09-18
+@homepage : https://github.com/CharlieLee529
 """
 import torch
 
